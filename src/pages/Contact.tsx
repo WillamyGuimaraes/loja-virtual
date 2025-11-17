@@ -27,7 +27,7 @@ const Contact = () => {
 
     // Send via WhatsApp
     const message = `*Contato do Site*\n\nNome: ${formData.name}\nEmail: ${formData.email}\nTelefone: ${formData.phone || 'Não informado'}\n\nMensagem:\n${formData.message}`;
-    const phoneNumber = '5511999999999'; // Replace with actual WhatsApp number
+    const phoneNumber = '5595999999999'; // Replace with actual WhatsApp number
     const encodedMessage = encodeURIComponent(message);
     window.open(`https://wa.me/${phoneNumber}?text=${encodedMessage}`, '_blank');
     
@@ -36,7 +36,7 @@ const Contact = () => {
   };
 
   const handleWhatsAppDirect = () => {
-    const phoneNumber = '5511999999999';
+    const phoneNumber = '5595999999999';
     window.open(`https://wa.me/${phoneNumber}`, '_blank');
   };
 
@@ -101,7 +101,7 @@ const Contact = () => {
                       onChange={(e) =>
                         setFormData({ ...formData, phone: e.target.value })
                       }
-                      placeholder="(11) 99999-9999"
+                      placeholder="(95) 99999-9999"
                     />
                   </div>
 
@@ -143,7 +143,7 @@ const Contact = () => {
                         <h3 className="font-semibold text-foreground mb-1">
                           Telefone
                         </h3>
-                        <p className="text-muted-foreground">(11) 99999-9999</p>
+                        <p className="text-muted-foreground">(95) 99999-9999</p>
                       </div>
                     </div>
 
@@ -170,7 +170,7 @@ const Contact = () => {
                           Localização
                         </h3>
                         <p className="text-muted-foreground">
-                          São Paulo, SP<br />
+                          Cidade, UF<br />
                           Brasil
                         </p>
                       </div>
